@@ -7,13 +7,7 @@
 aiohappyeyeballs==2.7.1
     # via aiohttp
 aiohttp==3.14.5
-    # via
-    #   aiosendspin
-    #   music-assistant-client
-aiosendspin==10.2.2
-    # via
-    #   aiosendspin-mpris
-    #   sendspin
+aiosendspin==10.3.0
 aiosendspin-mpris==2.1.1
     # via sendspin
 aiosignal==1.4.0
